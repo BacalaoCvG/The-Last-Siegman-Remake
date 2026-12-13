@@ -1,0 +1,8 @@
+*.zip
+*.exe
+*.pck
+*.x86_64
+*.tar.gz
+*.tmp
+.DS_Store
+Thumbs.db

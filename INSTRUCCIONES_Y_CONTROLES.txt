@@ -1,0 +1,25 @@
+THE LAST SIEGMAN REMAKE (3D FPS SURVIVAL HORROR)
+==================================================
+
+JUGAR GRATIS EN NAVEGADOR / DESCARGAR OFICIAL:
+https://bacalaocvg.itch.io/the-last-siegman-remake
+
+WINDOWS:
+1. Extrae The_Last_Siegman_Remake_v1.0.0_Windows.zip en una carpeta.
+2. Ejecuta "The Last Siegman Remake.exe" (asegurate de mantener el archivo .pck en la misma carpeta).
+
+LINUX:
+1. Extrae The_Last_Siegman_Remake_v1.0.0_Linux.zip en una carpeta.
+2. Da permisos de ejecucion: chmod +x The_Last_Siegman_Remake.x86_64
+3. Ejecuta: ./The_Last_Siegman_Remake.x86_64
+
+CONTROLES:
+- W / A / S / D : Moverse
+- Raton / Clic izquierdo : Apuntar y disparar
+- R : Recargar arma
+- Q : Cambiar arma (Revolver 9mm / Escopeta / Fusil)
+- E : Interactuar, abrir puertas, recoger objetos, comprar en Supervivencia
+- F : Encender / apagar linterna
+- Espacio : Esquivar / Dash (con invulnerabilidad breve)
+- 1 - 5 : Usar botiquines o pilas rapidas del inventario
+- I / Tab / Esc : Inventario / Pausa / Ajustes
